@@ -1,0 +1,11 @@
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio_y_CheckBox\bin\Debug\Radio_y_CheckBox.exe.config
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio_y_CheckBox\bin\Debug\Radio_y_CheckBox.exe
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio_y_CheckBox\bin\Debug\Radio_y_CheckBox.pdb
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio_y_CheckBox\obj\Debug\Radio_y_CheckBox.csproj.AssemblyReference.cache
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio_y_CheckBox\obj\Debug\Radio_y_CheckBox.Form1.resources
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio_y_CheckBox\obj\Debug\Radio_y_CheckBox.Properties.Resources.resources
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio_y_CheckBox\obj\Debug\Radio_y_CheckBox.csproj.GenerateResource.cache
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio_y_CheckBox\obj\Debug\Radio_y_CheckBox.csproj.CoreCompileInputs.cache
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio_y_CheckBox\obj\Debug\Radio_y_CheckBox.exe
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio_y_CheckBox\obj\Debug\Radio_y_CheckBox.pdb
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio_y_CheckBox\obj\Debug\Radio_y_CheckBox.frmSalario.resources
